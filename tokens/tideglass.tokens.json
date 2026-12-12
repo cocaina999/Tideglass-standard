@@ -1,5 +1,5 @@
 {
-  "$description": "Tideglass 1.0.0 design tokens (DTCG 2025.10). Generated from kit/tideglass.css by `npm run tokens`. Edit the CSS, not this file.",
+  "$description": "Tideglass 1.1.0 design tokens (DTCG 2025.10). Generated from kit/tideglass.css by `npm run tokens`. Edit the CSS, not this file.",
   "brand": {
     "$type": "color",
     "tint": {

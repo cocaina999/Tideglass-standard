@@ -49,7 +49,7 @@ Add `data-hold` to rows, cards and bubbles that have a long-press action.
 | Tab bar, segmented control | M on the touched item | Peel. The shared blob glides to it (see [Navigation](06-navigation.md#the-blob)). Selection haptic. |
 | Switch | S | The thumb glides and stretches 14% along its travel; the track tint fades in 150ms. Selection haptic. |
 | Row, card | L | Long-press charges and pops when it has `data-hold`. |
-| Message bubble | None on tap | Long-press as rows (`data-press="l" data-hold`). Swipe to reply follows the finger with a rubber band; past 56px the reply icon drops in with a light tick; it springs back on Glide. |
+| Message bubble | Shrink | Shrinks evenly to 98.5% while pressed and eases back in 0.18s, the way Messages does: no dent, lean or peel. Long-press keeps charging (`data-press="l" data-hold`). Swipe to reply follows the finger with a rubber band; past 56px the reply icon drops in with a light tick; it springs back on Glide. |
 | Text field, composer | None | On focus the rim brightens and a soft glow appears in 200ms. Still at rest. |
 | Buy, pay, confirm, delete | Firm | No peel, no wobble. Success shows when the action is done, not on the press. |
 | Emoji and reaction keys | Lift | Glide back. |
@@ -64,7 +64,7 @@ Add `data-hold` to rows, cards and bubbles that have a long-press action.
 - **TO-4** Dragging 40px or more off a control **must** peel it back without firing, even if the finger returns.
 - **TO-5** Scrolling wins: if a scroll starts, the dent **must** drop at once, with no peel.
 - **TO-6** Only S and M **may** lean. Rows, cards and anything inside a scrolling list **must not**.
-- **TO-7** Text you read **must not** squash: bubbles do not dent on tap, rows are L at most, and labels move only inside S or M controls.
+- **TO-7** Text you read **must not** squash or stretch: a bubble shrinks evenly to 98.5% while pressed and eases back in 0.18s, the way Messages does (no dent, lean or peel), rows are L at most, and labels move only inside S or M controls.
 - **TO-8** A press **must** show one visible rebound at most. Firm **must not** overshoot.
 - **TO-9** A role **may** make a tier calmer (S → M → L → Firm), never stronger.
 - **TO-10** Presses **must** animate transform and tint only. `will-change` is set while pressed and removed after.

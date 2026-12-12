@@ -1,5 +1,5 @@
 /*!
- * Tideglass 1.0.0
+ * Tideglass 1.1.0
  * Read on sea glass. Touch jelly. See through the tide.
  * Web kit: tokens, materials, touch states and core components.
  * MIT License. Spec: spec/README.md
@@ -906,7 +906,7 @@
 .tg-tab:is([aria-current]:not([aria-current="false"]),[aria-selected="true"]) .tg-icon{fill:color-mix(in srgb,currentColor 22%,transparent)}
 .tg-tab .tg-badge{position:absolute;top:2px;left:calc(50% + 4px)}
 
-/* Bubble: sea glass you read. Never dents on tap, never blurs. */
+/* Bubble: sea glass you read. Never blurs. On tap it shrinks evenly to 98.5%, the way Messages does (TO-7). */
 .tg-bubble{
   width:fit-content;
   max-width:min(80%,34rem);
@@ -917,6 +917,11 @@
 }
 .tg-bubble.is-in{border-end-start-radius:6px;transform-origin:0 100%}
 .tg-bubble.is-out{margin-inline-start:auto;border-end-end-radius:6px;transform-origin:100% 100%;--_c1:var(--tg-shallow-1);--_c2:var(--tg-shallow-2)}
+/* No dent, lean or peel on a bubble: it shrinks while pressed and eases back. Held, it keeps charging to .965. */
+.tg-bubble{transition:transform .18s ease}
+.tg-bubble[data-tg-state="dent"]{transform:scale(.985);transition:transform .18s ease}
+.tg-bubble[data-hold][data-tg-state="dent"]{transform:scale(.965);transition:transform var(--tg-dur-hold) cubic-bezier(.2,.6,.4,1)}
+.tg-bubble[data-tg-state="peel"]{animation:none}
 .tg-bubble-meta{float:inline-end;margin:6px 0 -2px 10px;font:var(--tg-type-micro);font-weight:400;color:var(--tg-text-2);font-variant-numeric:tabular-nums}
 
 /* Overlays: menu, sheet, toast. Thick glass; they grow from what opened them. */

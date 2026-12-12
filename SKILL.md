@@ -3,7 +3,7 @@ name: tideglass
 description: Tideglass UI standard - frosted sea-glass surfaces for text, soft jelly controls that dent when pressed and spring back on release, and a see-through tide at scroll edges. Use when designing, building or reviewing a screen, component, theme or design system in the Tideglass style, in any brand color, for the web, SwiftUI or Compose.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   spec: spec/README.md
 ---
 
@@ -33,7 +33,7 @@ These are the rules agents break most. All are *must* unless marked.
 - **Text needs proof.** Text sits on Solid glass, Regular/Thick glass, or a tide's dense band. Secondary (gray) text on floating glass needs Thick or a tide under it. Thin glass carries icons only. No secondary text on Lagoon or Deep. (MA-1, CO-5, CO-6, CO-7)
 - **Bars are tides.** Full-width top and bottom bars are `.tg-tide`; the tab bar and composer are floating jelly *inside* a bottom tide. Tide text is primary text in the dense band, and tide actions are jelly icon buttons, never bare accent links. (NA-1, NA-2, CO-8)
 - **One blob per tab bar or segment.** It glides between items; selection never jumps and never shows by color alone (add icon fill or weight). (NA-3, NA-4)
-- **Reading surfaces are still.** Bubbles never dent on tap; rows and cards are L at most and never lean. (TO-6, TO-7)
+- **Reading surfaces barely move.** A bubble only shrinks evenly to 98.5% while pressed, like Messages, and never dents; rows and cards are L at most and never lean. (TO-6, TO-7)
 - **Small things glide, big things are firm.** Sheets, pages and anything over half the screen move on Firm (no overshoot). Exits never overshoot. Color and opacity never bounce. (MO-2, MO-3, MO-6)
 - **Nothing moves at rest** except live status (typing, progress) and one optional hero. The rim is 1px and still. (FD-2, MA-4)
 - **At most two glass layers stack**, the upper one Thick. Icons inside glass bars and fields use `.is-plain`. Never blur list rows or bubbles. (MA-7, MA-8, CP-3)

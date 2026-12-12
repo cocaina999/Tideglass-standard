@@ -62,7 +62,7 @@ Every rule in the standard, grouped by chapter. A screen is conformant when ever
 - [ ] **TO-4** Dragging 40px off a control cancels it, even if the finger returns.
 - [ ] **TO-5** A press that turns into a scroll drops the dent at once, with no peel.
 - [ ] **TO-6** Only S and M lean; nothing inside a scroller leans.
-- [ ] **TO-7** Text you read never squashes: bubbles don't dent on tap, rows are L at most.
+- [ ] **TO-7** Text you read never squashes: bubbles only shrink evenly to 98.5% on tap, rows are L at most.
 - [ ] **TO-8** One visible rebound at most; Firm never overshoots.
 - [ ] **TO-9** Roles only make a tier calmer.
 - [ ] **TO-10** Presses animate transform and tint only.
@@ -150,7 +150,7 @@ The mistakes reviews catch most often, with the rule each one breaks.
 | Show the selected tab by color only | Blob plus icon fill or weight | NA-4, AX-5 |
 | Snap the selection from tab to tab | One blob that glides | NA-3 |
 | Put the orb inside the tab bar, or add a second Deep button | One orb beside the bar | NA-5, MA-9 |
-| Squash a whole message bubble on tap | Bubbles are still; long-press charges at L | TO-7 |
+| Squash or peel a whole message bubble on tap | Bubbles shrink evenly to 98.5% and ease back; long-press charges at L | TO-7 |
 | Let a row or card wobble | Rows and cards are L: a slight even dent, no rebound | TO-6, TO-8 |
 | Bounce a sheet into place | Big things move on Firm | MO-2 |
 | Bounce a "Buy" button | Costly actions are Firm | TO-9, CP-4 |

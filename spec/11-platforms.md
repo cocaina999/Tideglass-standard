@@ -102,7 +102,7 @@ Or link them directly:
 ### JavaScript API
 
 ```js
-Tideglass.version             // "1.0.0"
+Tideglass.version             // "1.1.0"
 Tideglass.init(root?)         // set up blob hosts and sliders under root (automatic, also for added DOM)
 Tideglass.select(host, item)  // select an item in a tab bar or segmented control
 Tideglass.open(el, opener?)   // show an overlay, growing from opener; returns a promise

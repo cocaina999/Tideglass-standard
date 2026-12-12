@@ -1,5 +1,5 @@
 /*!
- * Tideglass 1.0.0 presets: six brand starts named after real sea glass colors.
+ * Tideglass 1.1.0 presets: six brand starts named after real sea glass colors.
  * Load after tideglass.css, then set data-tg-brand on <html> or on any section.
  * Each preset passes every contrast pair in light and dark (`npm run check`).
  */

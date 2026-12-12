@@ -25,7 +25,7 @@ Every component is four answers: a **material**, a **layer**, a **thickness** an
 | Thumb | `.tg-thumb` | jelly | Foam (any) | Solid | none |
 | Avatar | `.tg-avatar` | jelly | Shallow (any) | Solid | S when pressable |
 | Badge | `.tg-badge` | flat Deep | n/a | n/a | none |
-| Message bubble | `.tg-bubble` | sea glass | Foam in, Shallow out | Solid | none; L with long-press |
+| Message bubble | `.tg-bubble` | sea glass | Foam in, Shallow out | Solid | shrink to 98.5%; L with long-press |
 | Menu | `.tg-menu` + `.tg-menu-item` | sea glass | Foam | Thick | L per item |
 | Sheet | `.tg-sheet` + `.tg-grabber`, over `.tg-scrim` | sea glass | Foam | Thick | none |
 | Toast | `.tg-toast` | sea glass | Foam | Thick | none |
@@ -150,7 +150,7 @@ Typing surfaces never dent. On focus the rim goes to full strength and a 1.5px a
 
 - `is-in` is Foam, `is-out` is Shallow; the tail corner flattens to 6px and new bubbles arrive from it (`.tg-arrive`).
 - `.tg-bubble-meta` floats to the end of the last line in Micro.
-- Bubbles are Solid. Never blur them, never dent them on tap.
+- Bubbles are Solid. Never blur them. On tap they shrink evenly to 98.5% and ease back, as in Messages; they never dent, lean or peel.
 - Typing status: `<span class="tg-typing"><i></i><i></i><i></i></span>`.
 
 ## Menus, sheets and toasts

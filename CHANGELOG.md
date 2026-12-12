@@ -2,6 +2,16 @@
 
 Tideglass follows [semantic versioning](https://semver.org). The spec, the kit and the tokens share one version number; see [spec/README.md](spec/README.md#versioning) for what counts as major, minor and patch.
 
+## 1.1.0
+
+### Standard
+
+- **TO-7**: a message bubble now shrinks evenly to 98.5% while pressed and eases back in 0.18s, the way Messages does on iPhone. It still never dents, leans or peels, and its text never squashes. A bubble that stays still is still conformant. Updated in the touch table, the components chapter, the review checklist and SKILL.md.
+
+### Kit
+
+- `.tg-bubble` shrinks while pressed and skips the peel; with `data-hold` it keeps charging to .965 until the long-press fires.
+
 ## 1.0.0
 
 The first release of the standard.

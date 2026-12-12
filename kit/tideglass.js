@@ -1,5 +1,5 @@
 /*!
- * Tideglass 1.0.0 · touch physics for the web kit.
+ * Tideglass 1.1.0 · touch physics for the web kit.
  * Dent and peel, long-press, the selection blob, switch stretch, slider sync,
  * overlays and the haptics bridge. No dependencies. Works as a classic
  * <script>, a CommonJS require, or a side-effect import in a bundler.
@@ -12,7 +12,7 @@
 })(typeof window !== 'undefined' ? window : undefined, function (win) {
   'use strict';
 
-  var VERSION = '1.0.0';
+  var VERSION = '1.1.0';
   var noop = function () {};
   // Server rendering: expose the same shape, do nothing.
   if (!win || !win.document) {
